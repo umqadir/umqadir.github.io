@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Uzair Qadir</title>
-  <meta name="description" content="Uzair Qadir — selected work.">
+  <meta name="description" content="Uzair Qadir — selected work and writing.">
   <meta name="color-scheme" content="light dark">
   <style>
     :root {
@@ -34,9 +34,17 @@
       -webkit-font-smoothing: antialiased;
     }
     main {
-      max-width: 40rem;
+      max-width: 66rem;
       margin: 0 auto;
       padding: 4rem 1.5rem 3rem;
+    }
+    .columns {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      column-gap: 4rem;
+    }
+    @media (max-width: 52rem) {
+      .columns { grid-template-columns: minmax(0, 1fr); }
     }
     h1 {
       font-size: 1.6rem;
@@ -64,6 +72,11 @@
       color: var(--muted);
       font-size: 0.95rem;
     }
+    .content p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0 0 1.25rem;
+    }
     .content li > a:first-child {
       font-weight: 550;
       font-size: 1rem;
@@ -82,7 +95,8 @@
   <main>
     <h1>Uzair Qadir</h1>
 
-    <div class="content">
+    <div class="columns">
+      <section class="content projects">
 <h2>Selected work</h2>
 <ul>
 <li><a href="https://github.com/umqadir/council-discourse">council-discourse</a> - NYC Council meetings transcribed with speakers named and meetings chaptered. Inspired by Vikram Oberoi's citymeetings.nyc. Live: <a href="https://discourse.qqlab.io/">discourse.qqlab.io</a>.</li>
@@ -92,6 +106,12 @@
 <li><a href="https://github.com/umqadir/small-lm-lab">small-lm-lab</a> - small language models trained from scratch to locate when induction heads form.</li>
 <li><a href="https://github.com/umqadir/nettalk">nettalk</a> - from-scratch NumPy reproduction of NETtalk, an early text to speech system using a neural network w/ 18,629 parameters and a single hidden layer (Sejnowski &amp; Rosenberg, 1987).</li>
 </ul>
+      </section>
+
+      <section class="content writing">
+<h2>Writing</h2>
+<p>Nothing published yet.</p>
+      </section>
     </div>
 
     <h2>Contact</h2>

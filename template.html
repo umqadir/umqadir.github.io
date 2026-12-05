@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Uzair Qadir</title>
-  <meta name="description" content="Uzair Qadir — selected work.">
+  <meta name="description" content="Uzair Qadir — selected work and writing.">
   <meta name="color-scheme" content="light dark">
   <style>
     :root {
@@ -34,9 +34,17 @@
       -webkit-font-smoothing: antialiased;
     }
     main {
-      max-width: 40rem;
+      max-width: 66rem;
       margin: 0 auto;
       padding: 4rem 1.5rem 3rem;
+    }
+    .columns {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      column-gap: 4rem;
+    }
+    @media (max-width: 52rem) {
+      .columns { grid-template-columns: minmax(0, 1fr); }
     }
     h1 {
       font-size: 1.6rem;
@@ -64,6 +72,11 @@
       color: var(--muted);
       font-size: 0.95rem;
     }
+    .content p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0 0 1.25rem;
+    }
     .content li > a:first-child {
       font-weight: 550;
       font-size: 1rem;
@@ -82,8 +95,14 @@
   <main>
     <h1>Uzair Qadir</h1>
 
-    <div class="content">
+    <div class="columns">
+      <section class="content projects">
 {{ content }}
+      </section>
+
+      <section class="content writing">
+{{ writing }}
+      </section>
     </div>
 
     <h2>Contact</h2>
